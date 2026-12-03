@@ -1,0 +1,309 @@
+/* ChamaObra brand layer — template layout remains in the original Webflow stylesheet */
+:root{--brand-navy:#10263d;--brand-orange:#E86A00;--brand-orange-tint:color-mix(in srgb, var(--brand-orange) 13%, white);--brand-cream:color-mix(in srgb, var(--brand-orange) 5%, white);--brand-ink:#17283a;--brand-muted:#64748b;}
+html{scroll-behavior:smooth;scroll-padding-top:90px}body{color:var(--brand-ink)}
+.navbar-white{background:#fff!important}.chamaobra-logo{width:285px!important;max-width:100%;height:auto!important;object-fit:contain}.footer-brand-2 .chamaobra-logo{width:265px!important}
+.brand-button,.blue-download-button,.blue-button{background:var(--brand-navy)!important;border-color:var(--brand-navy)!important;color:#fff!important}.brand-button:hover,.blue-download-button:hover,.blue-button:hover{background:var(--brand-orange)!important;border-color:var(--brand-orange)!important}
+.yellow-download-button,.brand-submit{background:var(--brand-orange)!important;border-color:var(--brand-orange)!important;color:#fff!important}.yellow-download-button:hover,.brand-submit:hover{background:var(--brand-orange)!important;box-shadow:inset 0 0 0 2px var(--brand-navy)}
+.stat{background:var(--brand-navy)!important}.stat-card .heading-02{color:var(--brand-orange)!important}.content-03-card h1,.content-04-right h1,.content-05-right h1{color:var(--brand-navy)!important}
+.faq-tab-link.w--current{background:var(--brand-orange-tint)!important;color:var(--brand-navy)!important}.faq-header{cursor:pointer}.faq-rotate-icon{transition:transform .25s}
+.footer-dark{background:var(--brand-navy)!important}.footer-list-title{color:var(--brand-orange)!important}.footer-link:hover{color:var(--brand-orange)!important}
+#lista-espera{scroll-margin-top:40px}.home-02-hero{overflow:hidden}
+ 
+.heading-01, .heading-02, .heading-03 {
+  color: var(--brand-navy);
+}
+
+.heading-accent {
+  color: var(--brand-orange);
+}
+
+.content-04-left, .content-05-left {
+  background: transparent !important;
+}
+
+.waitlist-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 10px;
+  width: 100%;
+  max-width: 560px;
+}
+
+.home-02-hero-left .buttons-group-box,
+.cta-download-box {
+  width: 100%;
+}
+
+.cta-right {
+  min-width: 0;
+}
+
+.cta-right .cta-download-box {
+  display: block;
+}
+
+.waitlist-label, .form-message {
+  flex-basis: 100%;
+  font-size: 14px;
+  margin: 0;
+}
+
+.waitlist-label {
+  font-weight: 600;
+}
+
+.waitlist-form input[type="email"],
+.waitlist-choice select {
+  flex: 1 1 190px;
+  min-width: 0;
+  min-height: 52px;
+  border: 1px solid #a4afbc;
+  border-radius: 8px;
+  padding: 0 14px;
+  font: inherit;
+  background: #fff;
+  color: var(--brand-ink);
+}
+
+.waitlist-form .brand-submit {
+  flex: 1 0 auto;
+  min-height: 52px;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 8px;
+  color: var(--brand-navy) !important;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.waitlist-form :focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.waitlist-form button:disabled {
+  opacity: .65;
+  cursor: wait;
+}
+
+.form-message {
+  min-height: 0;
+  color: inherit;
+}
+
+.form-message.error {
+  font-weight: 700;
+}
+
+@media (max-width: 767px) {
+  .chamaobra-logo { width: 175px !important; }
+  .home-02-hero { padding-top: 40px; }
+}
+
+@media (max-width: 479px) {
+  .waitlist-form input[type="email"], .waitlist-form .brand-submit {
+    flex-basis: 100%;
+  }
+}
+
+.cta-wrapper {
+  background: var(--brand-cream);
+  color: var(--brand-navy);
+}
+
+.w-webflow-badge {
+  display: none !important;
+}
+
+.stat-card {
+  border-color: #8092a6;
+}
+
+.footer-dark,
+.footer-dark .footer-link {
+  color: #fff;
+}
+
+.footer-dark .body-01-regular,
+.footer-copyright {
+  color: #e0e9f4;
+}
+
+.brand-button:hover .button-text,
+.blue-download-button:hover .button-text {
+  color: var(--brand-navy);
+}
+
+.content-05-container {
+  background-color: var(--brand-orange-tint);
+}
+
+.stat-container, .content-04-container {
+  background: var(--brand-cream);
+}
+
+.stat-card .body-01-regular {
+  color: var(--brand-navy);
+  font-weight: 600;
+}
+
+.content-03-card-logo-box {
+  background: transparent;
+  color: var(--brand-navy);
+}
+
+.content-03-card-logo {
+  width: 40px;
+  height: 40px;
+}
+
+.home-02-hero-right {
+  display: flex;
+  justify-content: center;
+  min-width: 0;
+}
+
+.home-02-hero-image, .proposals-mockup {
+  width: clamp(300px, 30vw, 380px);
+  max-width: 100%;
+  height: auto;
+}
+
+.home-02-hero + .stat {
+  margin-top: 38px;
+}
+
+@media (max-width: 767px) {
+  .home-02-hero-right {
+    align-self: center;
+    width: 100%;
+  }
+
+  .home-02-hero-image {
+    width: min(100%, 340px);
+  }
+
+  .home-02-hero + .stat {
+    margin-top: 40px;
+  }
+}
+
+.content-04-container,
+.content-05-container {
+  padding-block: 40px;
+}
+
+.proposals-mockup {
+  width: clamp(280px, 28vw, 360px);
+  display: block;
+}
+
+@media (max-width: 991px) {
+  .content-04-container,
+  .content-05-container {
+    gap: 20px;
+    padding-block: 24px;
+  }
+
+  .content-04-left,
+  .content-05-left {
+    width: 100%;
+  }
+
+  .content-04-right,
+  .content-05-right {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .proposals-mockup {
+    width: min(100%, 320px);
+  }
+
+  .content-04-right {
+    margin-top: 35px;
+  }
+
+  .content-05-right {
+    margin-top: 32px;
+  }
+}
+
+.provider-hero-figure {
+  width: 100%;
+  margin: 0;
+  text-align: center;
+}
+
+.provider-checks {
+  padding-left: 0;
+  list-style: none;
+}
+
+.provider-checks li + li {
+  margin-top: 18px;
+}
+
+.provider-cta .cta-left {
+  min-width: 0;
+  width: 100%;
+  height: auto;
+  align-self: center;
+}
+
+.provider-cta .cta-image {
+  display: block;
+  width: min(100%, 480px);
+  height: auto;
+  margin-inline: auto;
+  padding: 0;
+  object-fit: contain;
+}
+
+.provider-cta .waitlist-form {
+  margin-bottom: 23px;
+}
+
+@media (min-width: 992px) {
+  .provider-cta .cta-left {
+    align-self: flex-end;
+  }
+}
+
+.waitlist-choice {
+  flex: 1 0 100%;
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+
+.form-message.success {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr);
+  align-items: center;
+  gap: 2px 12px;
+  padding: 14px;
+  border: 1px solid #a8d8bd;
+  border-radius: 12px;
+  background: #eef9f2;
+  color: #194632;
+}
+
+.form-message.success strong {
+  font-size: 16px;
+}
+
+.form-success-icon {
+  display: grid;
+  grid-row: span 2;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  color: #fff;
+  background: #236546;
+  font-size: 20px;
+}
