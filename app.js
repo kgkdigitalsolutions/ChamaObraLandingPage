@@ -41,3 +41,21 @@ document.querySelectorAll(".waitlist-form").forEach((form) => {
     }
   });
 });
+
+if ("IntersectionObserver" in window) {
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    for (const { target, isIntersecting } of entries) {
+      if (!isIntersecting) continue;
+      target.setAttribute("data-scroll-reveal", "visible");
+      observer.unobserve(target);
+    }
+  }, { root: document, rootMargin: "0px 0px 48px 0px" });
+
+  const offscreenBlocks = [...document.querySelectorAll("[data-scroll-reveal]")]
+    .filter((block) => block.getBoundingClientRect().top >= window.innerHeight);
+
+  for (const block of offscreenBlocks) {
+    block.setAttribute("data-scroll-reveal", "pending");
+    revealObserver.observe(block);
+  }
+}
