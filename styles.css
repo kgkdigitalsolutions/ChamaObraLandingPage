@@ -574,3 +574,10 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}body{color:var(--brand-ink)}
     padding-top: 64px;
   }
 }
+
+/* Match the navy in the logo and app mockups to the page palette. */
+.landing-page .navbar-brand-three .chamaobra-logo,
+.landing-page .home-02-hero-image,
+.landing-page .proposals-mockup {
+  filter: url("/assets/brand-blue-filter.svg#lighten-navy");
+}

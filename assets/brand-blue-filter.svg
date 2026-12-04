@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <filter id="lighten-navy" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <!-- Select dark blue by combining blue-red and green-red separation with a low red level. -->
+    <feColorMatrix in="SourceGraphic" type="matrix" values="
+      -20 0 20 0 -0.90
+      -30 30 0 0 -0.45
+      -14 0 0 0 2.75
+      0 0 0 0 1" result="blueChannels"/>
+    <feColorMatrix in="blueChannels" type="matrix" values="
+      0 0 0 0 0
+      0 0 0 0 0
+      0 0 0 0 0
+      1 1 1 0 -2" result="navyMask"/>
+    <feFlood flood-color="#315b85" result="brandBlue"/>
+    <feComposite in="brandBlue" in2="navyMask" operator="in" result="replacement"/>
+    <feComposite in="replacement" in2="SourceGraphic" operator="atop"/>
+  </filter>
+</svg>
