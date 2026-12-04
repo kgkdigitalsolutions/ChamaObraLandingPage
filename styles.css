@@ -1,5 +1,5 @@
 /* ChamaObra brand layer — template layout remains in the original Webflow stylesheet */
-:root{--brand-navy:#10263d;--brand-orange:#E86A00;--brand-orange-tint:color-mix(in srgb, var(--brand-orange) 13%, white);--brand-cream:color-mix(in srgb, var(--brand-orange) 5%, white);--brand-ink:#17283a;--brand-muted:#64748b;}
+:root{--brand-navy:#315b85;--brand-navy-on-orange:#10263d;--brand-orange:#E86A00;--brand-orange-tint:color-mix(in srgb, var(--brand-orange) 13%, white);--brand-cream:color-mix(in srgb, var(--brand-orange) 5%, white);--brand-ink:#355570;--brand-muted:#64748b;}
 html{scroll-behavior:smooth;scroll-padding-top:90px}body{color:var(--brand-ink)}
 .navbar-white{background:#fff!important}.chamaobra-logo{width:285px!important;max-width:100%;height:auto!important;object-fit:contain}.footer-brand-2 .chamaobra-logo{width:265px!important}
 .brand-button,.blue-download-button,.blue-button{background:var(--brand-navy)!important;border-color:var(--brand-navy)!important;color:#fff!important}.brand-button:hover,.blue-download-button:hover,.blue-button:hover{background:var(--brand-orange)!important;border-color:var(--brand-orange)!important}
@@ -9,6 +9,10 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}body{color:var(--brand-ink)}
 .footer-dark{background:var(--brand-navy)!important}.footer-list-title{color:var(--brand-orange)!important}.footer-link:hover{color:var(--brand-orange)!important}
 #lista-espera{scroll-margin-top:40px}.home-02-hero{overflow:hidden}
  
+.landing-page .nav-link-black-text {
+  color: var(--brand-navy);
+}
+
 .heading-01, .heading-02, .heading-03 {
   color: var(--brand-navy);
 }
@@ -72,7 +76,7 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}body{color:var(--brand-ink)}
   padding: 10px 16px;
   border: 0;
   border-radius: 8px;
-  color: var(--brand-navy) !important;
+  color: var(--brand-navy-on-orange) !important;
   font: inherit;
   font-weight: 700;
   cursor: pointer;
